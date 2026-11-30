@@ -14,9 +14,9 @@
   "dependencies": {
     "@hocuspocus/extension-redis": "^4.9.0",
     "@hocuspocus/server": "^4.9.0",
-    "@tiptap/core": "^3.35.0",
-    "@tiptap/pm": "^3.35.0",
-    "@tiptap/starter-kit": "^3.35.0",
+    "@tiptap/core": "^3.35.1",
+    "@tiptap/pm": "^3.35.1",
+    "@tiptap/starter-kit": "^3.35.1",
     "@tiptap/y-tiptap": "^3.3.1",
     "ioredis": "^5.11.1",
     "jsonwebtoken": "^9.0.3",
@@ -27,7 +27,7 @@
   "devDependencies": {
     "@hocuspocus/provider": "^4.9.0",
     "@types/jsonwebtoken": "^9.0.10",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
     "@types/ws": "^8.18.2",
     "tsx": "^4.23.15",
