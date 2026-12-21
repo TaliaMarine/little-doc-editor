@@ -28,7 +28,7 @@
     "@tiptap/vue-3": "^3.35.2",
     "@tiptap/y-tiptap": "^3.3.2",
     "dompurify": "^3.5.1",
-    "mermaid": "^12.4.1",
+    "mermaid": "^13.0.0",
     "openapi-fetch": "^0.17.0",
     "pdfjs-dist": "^6.5.438",
     "pinia": "^4.1.0",
