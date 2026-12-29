@@ -117,6 +117,7 @@ jobs:
             ${{ needs.prepare.outputs.image }}-${{ matrix.component }}:${{ needs.prepare.outputs.major_minor }}
             ${{ needs.prepare.outputs.image }}-${{ matrix.component }}:${{ needs.prepare.outputs.major }}
             ${{ needs.prepare.outputs.image }}-${{ matrix.component }}:latest
+          annotations: org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}
 
       - name: Sign image (keyless)
         env:
