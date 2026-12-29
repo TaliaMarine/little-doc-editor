@@ -64,7 +64,8 @@ describe('planMoveToParent / planStep / validParents', () => {
 
   it('excludes the subtree from valid parents', () => {
     expect(validParents(tree, 'a').map(i => i.id)).toEqual(['b', 'c'])
-    expect([...subtreeIds(tree, 'a')].toSorted()).toEqual(['a', 'a1', 'a2'])
+    // eslint-disable-next-line unicorn/no-array-sort -- toSorted is ES2023; tsconfig lib is pinned to ES2022
+    expect([...subtreeIds(tree, 'a')].sort()).toEqual(['a', 'a1', 'a2'])
   })
 })
 

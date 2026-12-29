@@ -67,7 +67,8 @@ export function useCollabSession (pageId: string, guest?: { token: string, displ
 
   // One entry per connection (awareness carries only a display name, so two
   // people who share a name must not be merged); the local client first.
-  const people = computed(() => users.value.toSorted((a, b) => Number(b.self) - Number(a.self)))
+  // eslint-disable-next-line unicorn/no-array-sort -- toSorted is ES2023; tsconfig lib is pinned to ES2022
+  const people = computed(() => [...users.value].sort((a, b) => Number(b.self) - Number(a.self)))
 
   function retry () {
     timedOut.value = false
