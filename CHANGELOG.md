@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/TaliaMarine/little-doc-editor/compare/v0.4.1...v0.4.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **docker:** refresh the apk index before upgrading in frontend/collab images ([#46](https://github.com/TaliaMarine/little-doc-editor/issues/46)) ([0ca9ca6](https://github.com/TaliaMarine/little-doc-editor/commit/0ca9ca6b747c8ec3e31542448781f577cfa2a093))
+
 ## [0.4.1](https://github.com/TaliaMarine/little-doc-editor/compare/v0.4.0...v0.4.1) (2026-12-29)
 
 
