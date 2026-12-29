@@ -34,7 +34,8 @@ export function positionAt (siblings: Pick<PageTreeItem, 'position'>[], index: n
 function orderedChildren (items: Positioned[], parentId: string | null, excludeId: string): Positioned[] {
   return items
     .filter(item => item.parent_id === parentId && item.id !== excludeId)
-    .toSorted((a, b) => a.position - b.position)
+    // eslint-disable-next-line unicorn/no-array-sort -- toSorted is ES2023; tsconfig lib is pinned to ES2022
+    .sort((a, b) => a.position - b.position)
 }
 
 // Every id in the subtree rooted at `id`, including `id` (cycle-safe).
@@ -94,7 +95,8 @@ export function planStep (items: Positioned[], id: string, direction: 'up' | 'do
   }
   const all = items
     .filter(item => item.parent_id === self.parent_id)
-    .toSorted((a, b) => a.position - b.position)
+    // eslint-disable-next-line unicorn/no-array-sort -- toSorted is ES2023; tsconfig lib is pinned to ES2022
+    .sort((a, b) => a.position - b.position)
   const at = all.findIndex(item => item.id === id)
   const neighbour = all[direction === 'up' ? at - 1 : at + 1]
   return neighbour ? planDrop(items, id, neighbour.id, direction === 'up' ? 'before' : 'after') : null
