@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/TaliaMarine/little-doc-editor/compare/v0.4.0...v0.4.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* simplify negated parent-match condition in export tree paths ([#44](https://github.com/TaliaMarine/little-doc-editor/issues/44)) ([0829c5d](https://github.com/TaliaMarine/little-doc-editor/commit/0829c5dfca7ce35a74e064ce1591d3abee1b6c27))
+
 ## [0.4.0](https://github.com/TaliaMarine/little-doc-editor/compare/v0.3.1...v0.4.0) (2026-11-25)
 
 
