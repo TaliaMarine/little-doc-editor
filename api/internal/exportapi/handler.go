@@ -289,7 +289,7 @@ func treePaths(pages []exportPage, root pgtype.UUID) []string {
 	used := map[string]bool{}
 	for i, p := range pages {
 		dir := ""
-		if p.ParentID.Valid && !(root.Valid && p.ID == root) {
+		if p.ParentID.Valid && (!root.Valid || p.ID != root) {
 			dir = dirOf[p.ParentID]
 		}
 		base := safeName(p.Title)
