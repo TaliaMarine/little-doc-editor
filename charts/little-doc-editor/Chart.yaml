@@ -5,3 +5,10 @@ type: application
 version: 0.4.2
 appVersion: 0.4.2
 kubeVersion: '>=1.36.0-0'
+home: https://github.com/TaliaMarine/little-doc-editor
+sources:
+  - https://github.com/TaliaMarine/little-doc-editor
+# Lets tools that read the pushed OCI chart (e.g. a dashboard looking for release notes) find the GitHub project, the
+# same way the images' org.opencontainers.image.source label does.
+annotations:
+  org.opencontainers.image.source: "https://github.com/TaliaMarine/little-doc-editor"
