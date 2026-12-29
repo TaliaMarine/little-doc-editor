@@ -7,7 +7,7 @@ RUN npm run build
 RUN npm ci --omit=dev --ignore-scripts
 
 FROM node:26-alpine
-RUN apk upgrade --no-cache \
+RUN apk update && apk upgrade --no-cache \
  && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /opt/yarn* /usr/local/bin/yarn*
 WORKDIR /app
 ENV NODE_ENV=production
